@@ -1,34 +1,12 @@
-# Personal Resume Website
+# Aryan Patel
 
-Made a lil mainly focused on css project to have fun with css and learn css deploy it on vercel.
+A single-screen, matte black handwritten sketchbook portfolio with draggable die-cut stickers.
 
-## Project Structure
+Live site: connected via Vercel (served from `src/`).
 
-```
-personal-resume
-├── src
-│   ├── assets/
-│   ├── index.html
-├── vercel.json
-└── README.md
-```
+## Structure
 
-## Features
-
-- **Responsive Design**: The website is designed to be fully responsive on both pc and mobile.
-- **Animations**: just did whatever came to my mind as i was learning css.
-- **Wanna be dev**: ITS COOL WEBSITE C'MON
-
-## Setup Instructions
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Aryan-doms/personal-resume
-   ```
-
-2. Navigate to the project directory:
-   ```bash
-   cd personal-resume
-   ```
-
-3. Open the `src/index.html` file in your browser to view the website.
+- `src/index.html` — Single-screen layout (sketch, short bio, contact, and curated projects)
+- `src/style.css` — Zero-scroll `100dvh` responsive styling for desktop and mobile
+- `src/main.js` — Draggable stickers, private-build toggle, and one-click email copy
+- `src/assets/` — Transparent white-ink portrait sketch, 6 die-cut sticker PNGs, and `resume.pdf`
