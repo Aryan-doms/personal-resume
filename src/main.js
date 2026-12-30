@@ -64,7 +64,7 @@
   let timer;
   copyBtn.addEventListener('click', async () => {
     try {
-      await navigator.clipboard.writeText('acpatel2414@gmail.com');
+      await navigator.clipboard.writeText('acpatel2005@gmail.com');
       status.textContent = 'copied!';
     } catch {
       status.textContent = 'select to copy :)';
