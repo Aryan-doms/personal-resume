@@ -313,6 +313,7 @@ html, body {
   line-height: 1.32;
 }
 .extra-note { margin-top: 3px; color: var(--orange); font-family: var(--font-hand); font-size: clamp(17px, 1.25vw, 20px); line-height: 1.18; }
+.pw-note { color: var(--orange); font-family: var(--font-hand); font-size: 1.08em; white-space: nowrap; }
 .project-year { font-family: var(--font-hand); font-size: clamp(19px, 1.5vw, 24px); color: var(--ink-faint); align-self: start; padding-top: 6px; }
 
 /* MOBILE: Balanced, zero-void, single locked screen */
