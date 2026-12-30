@@ -9,4 +9,4 @@ Live site: connected via Vercel (served from `src/`).
 - `src/index.html` — Single-screen layout (sketch, short bio, contact, and curated projects)
 - `src/style.css` — Zero-scroll `100dvh` responsive styling for desktop and mobile
 - `src/main.js` — Draggable stickers, private-build toggle, and one-click email copy
-- `src/assets/` — Transparent white-ink portrait sketch and 6 die-cut sticker PNGs
+- `src/assets/` — Transparent white-ink portrait sketch and 5 die-cut sticker PNGs
