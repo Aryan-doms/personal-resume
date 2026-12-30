@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Aryan Patel — a quiet black sketchbook of things I've made.">
+    <meta name="description" content="Aryan Patel — designing and building sharp, thoughtful websites.">
     <title>aryan patel</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e0e0d'/%3E%3Cpath d='M16 5l2.3 8.2L26 16l-7.7 2.8L16 27l-2.3-8.2L6 16l7.7-2.8z' fill='%23ff6a2f'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,17 +14,17 @@
   <body>
     <div class="sheet">
       <main class="spread">
-        <!-- LEFT: Sketch upper-left + About underneath + Contact below -->
+        <!-- LEFT: Sketch upper-left + Confident bio + Hover polaroid peek + Actionable contact -->
         <div class="col-left">
           <section class="intro" aria-label="Hello">
             <div class="sketch-row">
               <div class="sketch-stage">
                 <img
                   class="aryan-sketch"
-                  src="./assets/aryan-sketch.png"
-                  alt="A hand-drawn white ink line sketch of Aryan wearing wired earbuds with a small orange star beside him."
-                  width="706"
-                  height="768"
+                  src="./assets/aryan-sketch.png?v=2"
+                  alt="A cute, friendly hand-drawn white ink doodle of Aryan smiling with happy curved eyes, tiny orange cheek blush marks, wired earbuds, and a little sparkle."
+                  width="659"
+                  height="738"
                   draggable="false"
                 >
                 <div class="doodle-note note-me" aria-hidden="true">
@@ -41,16 +41,24 @@
             <div class="about" aria-labelledby="about-heading">
               <h2 id="about-heading">a little about me</h2>
               <p class="about-copy">
-                exploring ai infrastructure right now, and making fun little websites on the side — could make one for you too.
+                exploring ai infrastructure, and designing &amp; building sharp websites for teams who care about taste.
               </p>
               <p class="about-copy">
-                honestly just the kid who loves taylor swift and codes with her songs on loop.
+                mostly running on curiosity and taylor swift on loop.
               </p>
             </div>
           </section>
 
+          <!-- Subtle tilted Polaroid peek shown on desktop hover only -->
+          <div class="peek-slot" aria-hidden="true">
+            <div class="polaroid" id="polaroid">
+              <div class="polaroid-media" id="polaroid-media"></div>
+              <span class="polaroid-cap" id="polaroid-cap"></span>
+            </div>
+          </div>
+
           <footer class="hi" aria-label="Contact">
-            <p class="hi-lead">want to talk or just say hi?</p>
+            <p class="hi-lead">open for new websites &amp; collaborations — email to start.</p>
             <div class="email-line">
               <button type="button" id="copy-email" class="email-btn">acpatel2005@gmail.com</button>
               <span class="copied-note" id="copied-note" role="status" aria-live="polite"></span>
@@ -64,14 +72,14 @@
           </footer>
         </div>
 
-        <!-- RIGHT: All 5 curated projects with draggable stickers -->
+        <!-- RIGHT: All 5 curated projects with crisp ownership lines & draggable stickers -->
         <section class="col-right" aria-labelledby="things-heading">
           <div class="section-label">
             <h2 id="things-heading">things i did</h2>
           </div>
 
           <ul class="project-list" role="list">
-            <li class="project-row" data-tilt="-4">
+            <li class="project-row" data-tilt="-4" data-peek="where">
               <div class="sticker-slot">
                 <img class="sticker proj-sticker" data-drag src="./assets/sticker-coffee.png" alt="Iced coffee cup sticker" width="172" height="269">
               </div>
@@ -80,12 +88,12 @@
                   <span class="project-name">where?</span>
                   <svg class="project-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14C7 10 10 7 14 4"/><path d="M7.5 4.2L14.2 3.8L13.8 10.5"/></svg>
                 </a>
-                <p class="project-note">good coffee &amp; quiet cafes around surat.</p>
+                <p class="project-note">solo design &amp; build — cafe discovery guide for surat.</p>
               </div>
               <span class="project-year">’25</span>
             </li>
 
-            <li class="project-row" data-tilt="5">
+            <li class="project-row" data-tilt="5" data-peek="lition">
               <div class="sticker-slot">
                 <img class="sticker proj-sticker" data-drag src="./assets/sticker-player.png" alt="Pocket music player sticker" width="250" height="259">
               </div>
@@ -94,40 +102,27 @@
                   <span class="project-name">lition</span>
                   <svg class="project-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14C7 10 10 7 14 4"/><path d="M7.5 4.2L14.2 3.8L13.8 10.5"/></svg>
                 </a>
-                <p class="project-note">a pocket music player concept you can press &amp; listen to.</p>
+                <p class="project-note">solo concept &amp; build — interactive pocket audio player site.</p>
               </div>
               <span class="project-year">’26</span>
             </li>
 
-            <li class="project-row" data-tilt="-3">
-              <div class="sticker-slot">
-                <img class="sticker proj-sticker" data-drag src="./assets/sticker-book.png" alt="Open sketchbook and pencil sticker" width="289" height="221">
-              </div>
-              <div class="project-text">
-                <a class="project-link" href="https://gen-ai-26154-sih.vercel.app" target="_blank" rel="noreferrer">
-                  <span class="project-name">sih · ntro</span>
-                  <svg class="project-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14C7 10 10 7 14 4"/><path d="M7.5 4.2L14.2 3.8L13.8 10.5"/></svg>
-                </a>
-                <p class="project-note">turns heavy reports into nine clean, honest pages.</p>
-              </div>
-              <span class="project-year">’26</span>
-            </li>
-
-            <li class="project-row" data-tilt="4">
+            <li class="project-row" data-tilt="-3" data-peek="jewels">
               <div class="sticker-slot">
                 <img class="sticker proj-sticker" data-drag src="./assets/sticker-ring.png" alt="Diamond ring sticker" width="175" height="241">
               </div>
               <div class="project-text">
-                <a class="project-link" href="https://rucikyjewels.myshopify.com" target="_blank" rel="noreferrer">
+                <button type="button" class="project-link project-toggle" aria-expanded="false" aria-controls="jewels-note">
                   <span class="project-name">ruciky jewels</span>
-                  <svg class="project-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14C7 10 10 7 14 4"/><path d="M7.5 4.2L14.2 3.8L13.8 10.5"/></svg>
-                </a>
-                <p class="project-note">virtual jewelry try-on, right from your camera. <span class="pw-note">pass: rucikyjewels</span></p>
+                  <span class="project-tag">client work</span>
+                </button>
+                <p class="project-note">client prototype — live camera jewelry try-on, demo on request.</p>
+                <p class="extra-note" id="jewels-note" hidden>email me for a quick live walkthrough.</p>
               </div>
               <span class="project-year">’25</span>
             </li>
 
-            <li class="project-row" data-tilt="-4">
+            <li class="project-row" data-tilt="4" data-peek="seven9">
               <div class="sticker-slot">
                 <img class="sticker proj-sticker" data-drag src="./assets/sticker-house.png" alt="Minimal modern house sticker" width="264" height="226">
               </div>
@@ -136,7 +131,21 @@
                   <span class="project-name">seven9 developers</span>
                   <svg class="project-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14C7 10 10 7 14 4"/><path d="M7.5 4.2L14.2 3.8L13.8 10.5"/></svg>
                 </a>
-                <p class="project-note">homes and buildings in silvassa, built with intention.</p>
+                <p class="project-note">client site — full design &amp; build for a real estate firm in silvassa.</p>
+              </div>
+              <span class="project-year">’26</span>
+            </li>
+
+            <li class="project-row" data-tilt="-3" data-peek="sih">
+              <div class="sticker-slot">
+                <img class="sticker proj-sticker" data-drag src="./assets/sticker-book.png" alt="Open sketchbook and pencil sticker" width="289" height="221">
+              </div>
+              <div class="project-text">
+                <a class="project-link" href="https://gen-ai-26154-sih.vercel.app" target="_blank" rel="noreferrer">
+                  <span class="project-name">sih · ntro</span>
+                  <svg class="project-arrow" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14C7 10 10 7 14 4"/><path d="M7.5 4.2L14.2 3.8L13.8 10.5"/></svg>
+                </a>
+                <p class="project-note">hackathon build — turns heavy reports into nine verified formats.</p>
               </div>
               <span class="project-year">’26</span>
             </li>
